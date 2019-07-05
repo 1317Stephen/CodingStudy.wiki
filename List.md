@@ -37,11 +37,11 @@
 | 단점 | 고정 크기 | 삽입/삭제 비효율: O(N)<br>(N개의 메모리를 추가 할당) | 임의 접근 불가: O(N) | 임의 접근 불가.<br>양방향 접근 불가 |
 
 # 3. 면접 문제
-	How do you find the middle element of a singly linked list in one pass?
+	**How do you find the middle element of a singly linked list in one pass?**
 
 	How do you check if a given linked list contains a cycle? How do you find the starting node of the cycle?
 
-	How do you reverse a linked list?
+	**How do you reverse a linked list?**
 
 	How do you reverse a singly linked list without recursion?
 
@@ -53,6 +53,6 @@
 
 	How do you find the sum of two linked lists using Stack?
 
-	단일 연결 리스트에서 맨 뒤에서 m번째 원소를 반환하는 함수를 구현하여라.
+	**단일 연결 리스트에서 맨 뒤에서 m번째 원소를 반환하는 함수를 구현하여라.**     
 m = 0이면, 맨 마지막 원소를 반환
 {1,2,3,4,5,6}, m = 2 (리턴값  4)
