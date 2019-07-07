@@ -1,6 +1,6 @@
 ## 자료구조
-* ### Array
-* ### String
+* ### [Array](https://github.com/1317Stephen/CodingStudy/wiki/Array)
+* ### [String]
 * ### [List](https://github.com/1317Stephen/CodingStudy/wiki/List)
 
 ## 개념 & 알고리즘
